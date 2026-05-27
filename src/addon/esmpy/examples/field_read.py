@@ -41,7 +41,7 @@ srcfield.read(filename=datafile, variable="so", timeslice=2)
 dstgrid = esmpy.Grid(filename=gridfile, filetype=esmpy.FileFormat.SCRIP)
 
 # Create a field on the center stagger locations of the latlon grid, also with
-# ungridded dimensions large enough to recieve the data from the source field
+# ungridded dimensions large enough to receive the data from the source field
 dstfield = esmpy.Field(dstgrid, name='dstfield', meshloc=esmpy.StaggerLoc.CENTER,
                       ndbounds=[33, 2])
 dstfield.data[...] = 1e20
